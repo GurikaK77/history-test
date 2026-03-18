@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ისტორიის ტესტები</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="hero-card">
+        <h1>ისტორიის ტესტები</h1>
+        <p>ვარიანტები, შესაბამისი დავალებები, დართული ფოტოები და ფაილში მოცემული პასუხები ერთ ადგილზე.</p>
+      </div>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="container toolbar-inner">
+      <div id="variantGrid" class="variant-grid"></div>
+      <div id="modeGrid" class="mode-grid"></div>
+      <div id="statusText" class="status"></div>
+    </div>
+  </div>
+
+  <main class="main">
+    <div class="container" id="app"></div>
+  </main>
+
+  <div id="questionModal" class="modal" aria-hidden="true">
+    <div class="modal-shell">
+      <div class="modal-topbar">
+        <button id="modalBackBtn" class="ghost-btn" type="button">← უკან დაბრუნება</button>
+        <div id="modalTitle" class="modal-title"></div>
+        <button id="modalAnswerBtn" class="primary-btn" type="button">პასუხის ნახვა</button>
+      </div>
+      <div class="modal-content-wrap">
+        <div id="modalContent" class="modal-content"></div>
+        <div id="modalAnswerBox" class="modal-answer-box"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">გაკეთებულია ატვირთული PDF-ის მიხედვით.</footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
